@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Nion Rahaman Akash — Data Science and Machine Learning. B.Sc. in Mathematics, PGD in Data Science.">
-    <meta name="keywords" content="Uncertainty Quantification, Scientific Machine Learning, Trustworthy AI, Machine Learning for Healthcare, Applied Mathematics, Nion Rahaman Akash">
+    <meta name="keywords" content="Machine Learning, Optimization, Deep Learning, Trustworthy AI, Uncertainty Quantification, Scientific Machine Learning, Healthcare, Nion Rahaman Akash">
     <meta name="author" content="Nion Rahaman Akash">
     <meta property="og:title" content="Nion Rahaman Akash — Data Science & Machine Learning">
     <meta property="og:description" content="B.Sc. in Mathematics, PGD in Data Science. Portfolio of machine learning and data analysis projects.">
@@ -25,10 +25,13 @@
             <div class="header-interests">
                 <div class="header-interests-label">Research Interests</div>
                 <ul class="interest-list">
+                    <li>Machine Learning</li>
+                    <li>Optimization</li>
+                    <li>Healthcare</li>
+                    <li>Trustworthy AI</li>
+                    <li>Deep Learning</li>
                     <li>Uncertainty Quantification</li>
                     <li>Scientific Machine Learning</li>
-                    <li>Trustworthy AI</li>
-                    <li>Machine Learning for Healthcare</li>
                 </ul>
             </div>
             <div class="social-links-header">
@@ -37,6 +40,10 @@
             </div>
             <div class="cv-download-group">
                 <a class="cv-download" href="cv/CV_Nion_Rahaman_Akash.pdf" target="_blank" rel="noopener" download><i class="fas fa-file-download"></i> Download CV</a>
+                <a class="cv-download cv-download-outline cv-doc" href="docs/BSc_Transcript_Nion_Rahaman_Akash.pdf" target="_blank" rel="noopener"><i class="fas fa-file-alt"></i> BSc Transcript</a>
+                <a class="cv-download cv-download-outline cv-doc" href="docs/PGD_Transcript_Nion_Rahaman_Akash.pdf" target="_blank" rel="noopener"><i class="fas fa-file-alt"></i> PGD Transcript</a>
+                <a class="cv-download cv-download-outline cv-doc" href="docs/IELTS_Report_Nion_Rahaman_Akash.pdf" target="_blank" rel="noopener"><i class="fas fa-file-alt"></i> IELTS Report</a>
+                <a class="cv-download cv-download-outline cv-doc" href="docs/GRE_Report_Nion_Rahaman_Akash.pdf" target="_blank" rel="noopener"><i class="fas fa-file-alt"></i> GRE Report</a>
             </div>
         </div>
         <div class="header-image">
@@ -46,7 +53,20 @@
 
     <main>
         <section id="about">
-            <p>I'm a Mathematics graduate from the University of Rajshahi with a Postgraduate Diploma in Data Science from United International University, plus specialized training in Applied Statistics using R from ISRT, University of Dhaka. My background in differential equations, numerical analysis, and statistics shapes how I think about machine learning: I care not only about how accurate a model is, but about how far its predictions can be trusted. Building projects in classification, regression, clustering, and deep learning — including a diabetes risk model where strong overall accuracy still missed about one in three diabetic cases — has shown me why that question matters. I want to work on methods that quantify uncertainty, combine scientific knowledge with data-driven models, and make AI reliable enough for high-stakes settings such as healthcare. I'm currently seeking a PhD/MS position in AI/ML/Applied Mathematics to pursue these questions in depth.</p>
+            <p>I'm a Mathematics graduate from the University of Rajshahi with a Postgraduate Diploma in Data Science from United International University, currently working as a Research Intern at TechWorks. My training in linear algebra, analysis, statistics, and numerical methods shapes how I approach machine learning: I'm interested in models that are not only accurate, but also efficient, well understood, and trustworthy. I'm developing MedSpecGraph, a lightweight CNN&ndash;GNN architecture for medical image classification (manuscript in preparation), and my broader interests span optimization, deep learning, uncertainty quantification, scientific machine learning, and machine learning for healthcare. I'm seeking a PhD/MS position in AI/ML/Applied Mathematics to pursue these questions in depth.</p>
+        </section>
+
+        <section id="research">
+            <h2>Research</h2>
+
+            <div class="experience-item">
+                <div class="experience-role">MedSpecGraph: Lightweight CNN&ndash;GNN for Medical Image Classification</div>
+                <div class="experience-meta">Manuscript in preparation for IEEE MIAC 2027</div>
+                <ul>
+                    <li>Engineered a Boundary-Conditioned Graph-Frequency Refinement (BC-GFR) module on ResNet-18 that balances low- and high-frequency graph features via local image-gradient gating over a fixed 8-neighbor grid.</li>
+                    <li>Conducting multi-seed benchmarks and ablations against GCN/GAT baselines on PathMNIST+ and OCTMNIST+ to evaluate boundary preservation, AUROC, FLOPs, and inference latency.</li>
+                </ul>
+            </div>
         </section>
 
         <section id="projects">
@@ -57,7 +77,11 @@
                 <div class="project-thumbnail"><i class="fas fa-notes-medical"></i></div>
                 <div class="project-content">
                     <div class="project-title">Diabetes Risk Prediction</div>
-                    <p class="project-description">Compared Logistic Regression, Random Forest, and a TensorFlow/Keras neural network for early diabetes risk classification from patient medical attributes (glucose, BMI, blood pressure, age), with feature scaling fitted on the training data only and evaluation by class-wise precision, recall, and F1. The simple Logistic Regression matched the neural network, whose training curves showed overfitting on the small dataset.</p>
+                    <ul class="project-points">
+                        <li>Compared Logistic Regression, Random Forest, and a TensorFlow/Keras neural network for diabetes risk classification (768 patients), with feature scaling fitted on training data only to avoid leakage.</li>
+                        <li>Logistic Regression and the neural network both reached 75% test accuracy (Random Forest 73%); class-wise precision, recall, and F1 showed every model missed about one-third of diabetic cases.</li>
+                        <li>Diagnosed neural-network overfitting from training curves and documented data limitations, including zero-coded missing values in nearly half the insulin readings.</li>
+                    </ul>
                     <span class="project-metric">75% accuracy (Logistic Regression &amp; ANN)</span>
                     <div class="project-tags">
                         <span class="project-tag">Python</span>
@@ -116,7 +140,7 @@
             <div class="education-item">
                 <div class="item-header">
                     <div class="education-degree">Postgraduate Diploma (PGD) in Data Science</div>
-                    <span class="item-date">2024</span>
+                    <span class="item-date">Feb 2024 &ndash; Aug 2024</span>
                 </div>
                 <div class="education-meta">United International University (UIU), Bangladesh &nbsp;·&nbsp; CGPA 3.44/4.00</div>
                 <p class="education-details">Key areas: Python, Machine Learning, Deep Learning, SQL, Data Analysis, Data Visualization.</p>
@@ -125,7 +149,7 @@
             <div class="education-item">
                 <div class="item-header">
                     <div class="education-degree">B.Sc. in Mathematics</div>
-                    <span class="item-date">2016 &ndash; 2022</span>
+                    <span class="item-date">Feb 2016 &ndash; Dec 2022</span>
                 </div>
                 <div class="education-meta">Dept. of Mathematics, University of Rajshahi, Bangladesh &nbsp;·&nbsp; CGPA 2.96/4.00</div>
                 <p class="education-details">Major theory: Statistics, Operations Research, Real Analysis, Linear Algebra, Numerical Analysis, Differential Equations, Discrete Mathematics, Theory of Matrices, Computer Programming (Fortran 90, C).</p>
@@ -139,6 +163,20 @@
 
         <section id="experience">
             <h2>Experience</h2>
+
+            <div class="experience-item">
+                <div class="item-header">
+                    <div class="experience-role">Research Intern</div>
+                    <span class="item-date">Aug 2026 &ndash; Present</span>
+                </div>
+                <div class="experience-meta">TechWorks</div>
+                <ul>
+                    <li>Reviewed academic and industry literature to identify research gaps for upcoming projects.</li>
+                    <li>Collected primary and secondary data and conducted market and competitor analysis.</li>
+                    <li>Cleaned and analyzed datasets in Python (Pandas, NumPy) to uncover actionable patterns.</li>
+                    <li>Prepared research summaries, slide decks, and weekly progress notes for senior researchers.</li>
+                </ul>
+            </div>
 
             <div class="experience-item">
                 <div class="item-header">
@@ -179,7 +217,7 @@
     </main>
 
     <footer>
-        <p>Last updated: November 2026. Design and source code from <a href="https://cs.stanford.edu/~yuhuiz/">Yuhui Zhang's website</a>.</p>
+        <p>Last updated: December 2026. Design and source code from <a href="https://cs.stanford.edu/~yuhuiz/">Yuhui Zhang's website</a>.</p>
     </footer>
 
     <div id="imageModal" class="modal">

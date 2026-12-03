@@ -388,6 +388,25 @@ section {
   color: #fff;
 }
 
+/* Academic document buttons (beside Download CV) */
+.cv-doc {
+  font-size: 0.85rem;
+  padding: 0.35rem 0.75rem;
+}
+
+/* Bullet points inside project cards */
+.project-points {
+  margin: 0 0 0.55rem;
+  padding-left: 1.1rem;
+}
+
+.project-points li {
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+  line-height: 1.55;
+  margin-bottom: 0.3rem;
+}
+
 /* Contact section */
 .contact-list {
   display: flex;
